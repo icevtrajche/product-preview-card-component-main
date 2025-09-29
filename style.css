@@ -1,4 +1,3 @@
-*
 * {
     /* outline: 1px solid rgb(255, 0, 0); */
     padding: 0;
@@ -17,7 +16,7 @@ body {
     flex-direction: column;
     background-color: hsl(30, 38%, 92%);
 }
-/* responisve Image */
+/* responsive Image */
 img {
     max-width: 100%;
 }
@@ -30,7 +29,7 @@ img {
    
 }
  
-.card {
+.card { 
     width: 350px;
     background-color: white;
     border-radius: 10px;
@@ -45,7 +44,7 @@ img {
 }
  
 .product-name {
-    font-family: "Fraunces", sans-serif;
+    font-family: "Fraunces", serif;
     color: black;
     font-size: 2.3em;
     line-height: 0.9;
@@ -54,23 +53,69 @@ img {
 .product-type {
     text-transform: uppercase;
     letter-spacing: 3px;
+    font-weight: 500;
 }
+ 
+.product-description{
+    line-height: 1.5em;
+    font-weight: 500;
+}
+ 
 .price-old{
     text-decoration: line-through;
 }
+ 
 .price-new{
-    color: hsl(158, 36%, 37%);
+    color: hsl(158, 42%, 37%);
     font-family: "Fraunces", serif;
     font-size: 2.3em;
-    font-weight: 700;
-}.price{
+    font-weight: bold;
+}
+ 
+.price{
     display: flex;
     align-items: center;
     gap: 1em;
 }
-
-.card-btn{
-    background-color: hsl(158, 36%, 37%);
-    border: none;
-    color: white;;
+ 
+.button-buy{
+    color: white;
+    background-color: hsl(158, 42%, 37%);
+    height: 3em; /*1em 16px*/
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+}
+ 
+.button-buy:hover{
+    cursor: pointer;
+}
+ 
+.button-buy:active{
+    background-color: hsl(158, 42%, 18%);
+}
+ 
+.desktop-image{
+    display: none;
+}
+.mobile-image{
+    display: block;
+}
+ 
+@media screen and (min-width: 768px) {
+    .card{
+        display: flex;
+        width: 600px;
+        /* overflow:visible; */
+    }
+   
+    .mobile-image{
+        display:none;
+    }
+    .desktop-image{
+    display: block;
+    width: 300px;
+}
 }
